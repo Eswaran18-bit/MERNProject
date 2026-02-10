@@ -1,0 +1,42 @@
+.my-subscription {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px 25px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.my-subscription h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 26px;
+  color: #333;
+}
+
+/* Subscription details */
+.my-subscription p {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #555;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Last detail has no border */
+.my-subscription p:last-child {
+  border-bottom: none;
+}
+
+/* Status highlight */
+.my-subscription .status-active {
+  color: green;
+  font-weight: 600;
+}
+
+.my-subscription .status-expired {
+  color: red;
+  font-weight: 600;
+}

@@ -1,0 +1,61 @@
+/* Container */
+.admin-subscriptions {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.admin-subscriptions h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #333;
+  font-size: 28px;
+}
+
+/* List */
+.admin-subscriptions ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* List items */
+.admin-subscriptions li {
+  background-color: #ffffff;
+  margin-bottom: 12px;
+  padding: 16px 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Hover effect */
+.admin-subscriptions li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Text inside li */
+.admin-subscriptions li span {
+  font-weight: 500;
+  color: #555;
+}
+
+/* Status color */
+.admin-subscriptions li span.status-active {
+  color: green;
+  font-weight: 600;
+}
+
+.admin-subscriptions li span.status-expired {
+  color: red;
+  font-weight: 600;
+}
